@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Conservatory — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="title-block">
+    <h1>🌿 Twin Conservatory</h1>
+    <div id="level-name">Level 1 · Spring Morning</div>
+  </div>
+  <div id="counter">FOUND 0 / 8 · 8 REMAINING</div>
+  <div id="stats">
+    <div id="timer-wrap">
+      <div id="timer">3:00</div>
+      <div id="timer-bar-track"><div id="timer-bar"></div></div>
+    </div>
+    <div id="score">SCORE 0</div>
+  </div>
+</header>
+
+<main>
+  <canvas id="board" width="1240" height="520"></canvas>
+  <div id="overlay" hidden>
+    <div id="overlay-card">
+      <h2 id="overlay-title">Level clear!</h2>
+      <p id="overlay-text"></p>
+      <button id="overlay-btn" type="button">Next level ▶</button>
+    </div>
+  </div>
+</main>
+
+<nav id="controls">
+  <span id="level-pills"></span>
+  <button id="btn-hint" type="button">💡 Hint (3)</button>
+  <button id="btn-pause" type="button">⏸ Pause</button>
+  <button id="btn-restart" type="button">↻ Restart</button>
+  <button id="btn-mute" type="button">🔊 Sound</button>
+  <button id="btn-next" type="button">Next ▶</button>
+</nav>
+
+<footer id="hint-line">
+  Click either picture where they differ · Arrows/WASD + Enter also work ·
+  H hint · P pause · R restart · M mute · N next · 1–4 jump level ·
+  wrong click −25 pts &amp; −5s
+</footer>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
